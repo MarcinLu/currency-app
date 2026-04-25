@@ -48,7 +48,7 @@ currency-app/
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/MarcinLu/currency-app>
 cd currency-app
 pip install -r requirements.txt
 ```
