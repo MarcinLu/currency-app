@@ -2,6 +2,8 @@
 
 A desktop application written in Python that visualizes currency exchange rates and gold prices using data from the National Bank of Poland (NBP API).
 
+<img width="1920" height="1032" alt="2026-04-26_20h55_10" src="https://github.com/user-attachments/assets/704f562c-0e2e-4a76-93e7-8700408247f5" />
+
 ## Features
 
 * Fetches real historical data from NBP API
